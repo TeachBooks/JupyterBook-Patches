@@ -14,3 +14,5 @@ class DarkModePatch(BasePatch):
         app.add_css_file(filename="fix_align_code.css")
         app.add_css_file(filename="fix_todo.css")
         app.add_css_file(filename="fix_tasklist.css")
+        app.add_css_file(filename="fix_admonition_overflow.css")
+
